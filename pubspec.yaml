@@ -1,0 +1,29 @@
+name: flutter_application_1
+description: "Persisting Data in Flutter (All Tasks A–D)"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  # Part A, Task 3, Task 10
+  shared_preferences: ^2.2.2 
+  # Part B/C, Task 4, Task 10
+  sqflite: ^2.3.0 
+  # Part B/C, Task 4, Task 10
+  path: ^1.8.3
+  # Part D, Task 9, Task 10
+  path_provider: ^2.1.1
+  # For state management (recommended for Task 3 persistence)
+  provider: ^6.0.5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
